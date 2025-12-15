@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!app.py
+!index.html
+!uploads/
+!dataset/
+!pretrained_models/
